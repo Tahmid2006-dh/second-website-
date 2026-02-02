@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURRENT-WORK</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* BODY & ANIMATED GRADIENT */
+    body {
+      height: 100vh;
+      background: linear-gradient(270deg, #020617, #0a2540, #0f3d3e);
+      background-size: 600% 600%;
+      animation: gradientMove 18s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* CONTAINER */
+    .container {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 800px;
+      box-shadow: 0 0 50px rgba(0, 255, 255, 0.2);
+    }
+
+    /* HEADING */
+    .heading {
+      font-size: 3rem;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #00e5ff;
+      text-shadow: 0 0 15px #00e5ff;
+      letter-spacing: 3px;
+    }
+
+    /* PARAGRAPHS */
+    .container p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      padding-left: 10px;
+      border-left: 4px solid #00e5ff;
+      transition: all 0.3s ease;
+    }
+
+    .container b {
+      color: #00ffff;
+      font-weight: 600;
+    }
+
+    .container p:hover {
+      transform: translateX(10px);
+      color: #a0ffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="heading">CURRENT-POSITION</h1>
+    <p><b>SME CONNECT BD ---</b> Chief Executive Officer</p>
+    <p><b>Independent Director ---</b> Bay Leasing and Investment Limited</p>
+    <p><b>Consultant ---</b> Empower Edge Limited</p>
+    <p><b>Project Administration ---</b> Promoting private sector investment through large-scale adoption of energy saving technologies and equipment for the garment sector of Bangladesh</p>
+  </div>
+</body>
+</html>

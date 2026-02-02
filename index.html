@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Tareq Ahmed</title>
+
+<style>
+/* --- GLOBAL --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(270deg, #020617, #0a2540, #0f3d3e);
+  background-size: 600% 600%;
+  animation: gradientMove 20s ease infinite;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* --- BACKGROUND ANIMATION --- */
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* --- FLOATING LIGHT CURSOR --- */
+.cursor-light {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), rgba(255,255,255,0) 70%);
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+  z-index: 9999;
+}
+
+/* --- NAVIGATION BUTTONS --- */
+.items {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+items a {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #00e5ff;
+  text-shadow: 0 0 10px #00e5ff;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00e5ff, #005bff);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0,229,255,0.5);
+}
+
+.btn:hover {
+  transform: translateY(3px);
+  box-shadow: 0 0 25px rgba(0,229,255,0.8);
+  background: linear-gradient(135deg, #00ffff, #0077ff);
+}
+
+/* --- HEADINGS --- */
+.heading {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.first {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #00e5ff;
+  text-shadow: 0 0 15px #00e5ff;
+  margin-bottom: 15px;
+}
+
+.second {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #7ab8e3;
+  text-shadow: 0 0 10px #7ab8e3;
+  margin-bottom: 25px;
+}
+
+/* --- YEAR BUTTONS --- */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.year-button1, .year-button2, .year-button3 {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #00e5ff, #005bff);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(0,229,255,0.5);
+  transition: all 0.5s ease;
+}
+
+.year-button1:hover, .year-button2:hover, .year-button3:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(0,229,255,0.8);
+  background: linear-gradient(135deg, #00ffff, #0077ff);
+}
+
+/* --- DESCRIPTION CARD --- */
+.description {
+  background: rgba(0,0,0,0.6);
+  padding: 30px 40px;
+  margin: 0 auto 50px;
+  max-width: 900px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  border-radius: 15px;
+  box-shadow: 0 0 40px rgba(0,229,255,0.3);
+  text-align: justify;
+}
+
+/* --- TOP RIGHT PHOTO --- */
+.top-right-photo {
+  position: absolute;
+  top: 50px;
+  right: 80px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00e5ff;
+  box-shadow: 0 0 25px rgba(0,229,255,0.5);
+  z-index: 10;
+  transition: transform 0.3s ease;
+}
+
+.top-right-photo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 45px rgba(0,229,255,0.8);
+}
+
+/* --- RESPONSIVE --- */
+@media(max-width: 1000px){
+  .description {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .top-right-photo {
+    width: 100px;
+    height: 100px;
+    top: 20px;
+    right: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<div class="items">
+  <a href="current.html" class="btn">CURRENT</a>
+  <a href="projects.html" class="btn">PROJECTS</a>
+  <a href="financing.html" class="btn">FINANCING</a>
+  <a href="student.html" class="btn">POST-STUDENT-LIFE</a>
+</div>
+
+<!-- FLOATING LIGHT -->
+<div class="cursor-light"></div>
+
+<!-- HEADER -->
+<div class="heading">
+  <h1 class="first">Brief Profile</h1>
+  <h1 class="second">Tareq Ahmed Sallahuddin Khan</h1>
+</div>
+
+<!-- YEAR BUTTONS -->
+<div class="container">
+  <a href="table.html" class="year-button1">2023-2025</a>
+  <a href="2020-2022.html" class="year-button2">2020-2022</a>
+  <a href="1999-2019.html" class="year-button3">1999-2019</a>
+</div>
+
+<!-- DESCRIPTION -->
+<p class="description">
+With over two decades of professional experience in SME sector development, project management, grant administration, and stakeholder engagement, I bring a proven track record of delivering impactful results for development partners, government agencies, and private sector clients. In my recent engagements, I have served as Grant Officer for World Bank–funded programs such as the Skills Voucher Program and the Export Readiness Fund, where I was responsible for screening grant applications, conducting on-site appraisals, and supporting grantees through the full project lifecycle. I have also contributed as Project Administrator for the IDCOL–managed Green Climate Fund initiative, coordinating activities, facilitating energy audits, and strengthening the capacity of financial institutions and RMG units in adopting energy-efficient technologies. Earlier in my career, I held senior leadership roles in the financial sector, including Vice President at Union Capital Ltd. and Head of SME at National Finance Ltd., where I led SME product development, policy formulation, and sectoral stakeholder engagement. My consulting experience also includes feasibility studies, enterprise training programs, and sector reform initiatives with organizations such as SME Foundation, UNICO Japan, and NIRAS Denmark. I am an Associate Member of the Institution of Management Consultants Bangladesh (IMCB) and hold a Post Graduate Diploma in Management Consulting. Over the years, I have participated in specialized training programs across Asia, including SME risk management, entrepreneurship development, and project appraisal. I am confident that my blend of technical expertise, leadership experience, and proven ability to work across diverse stakeholders makes me a strong candidate for this role. I would welcome the opportunity to discuss how my background aligns with your organization’s objectives and how I can contribute to your ongoing initiatives. Thank you for considering my application. I look forward to the possibility of contributing to your team.
+</p>
+
+<!-- TOP RIGHT PHOTO -->
+<img src="WhatsApp Image 2026-01-19 at 5.28.17 PM.jpeg" class="top-right-photo">
+
+<script>
+const light = document.querySelector(".cursor-light");
+document.addEventListener("mousemove", (e) => {
+  light.style.left = e.clientX + "px";
+  light.style.top = e.clientY + "px";
+});
+</script>
+
+</body>
+</html>
